@@ -1,0 +1,104 @@
+## Presentacion
+Hola soy jeronimo y esta es mi primera ficha en markdown 
+### 🎯 Objetivo de esta ficha
+Aprender a escribir documentos claros y bonitos usando Markdown.
+## ✅ Listas útiles
+
+### Lista con viñetas
+- Progracion
+- algebra
+- calculo
+
+### Lista numerada (pasos)
+1. Salsa
+2. regge
+3. trap
+4. Musica romantica
+
+### Checklist
+- [ ] Hacer tareas
+- [ ] jugar
+- [ ] dormir
+- [ ] comer
+- [ ] cocinar
+## 🔗 Enlaces
+
+Mi página favorita para aprender:
+- [brainly>>](<<https://brainly.com/>>)
+
+Un video recomendado:
+- [<<JULIO profe>>](https://www.youtube.com/user/julioprofe)
+~## 🖼️ Imagen
+
+![Imagen de ejemplo](<<https://search.brave.com/images?q=julio+profe&source=web>>)
+## 🌈 Emojis con intención
+
+Hoy me siento: <<🙂 / 😎 / 🤖 / 🚀 etc.>>
+Mis herramientas favoritas: <<💻 🧠 🔧>>
+## 🧩 Bloques para un buen diseño
+
+> **Tip:** si tu documento se entiende sin explicarlo en voz alta, está bien escrito.
+
+---
+
+### Código en bloque (Python)
+```python
+def saludar(jeronimo):
+    return f"Hola, {jeronimo}!"
+
+print(saludar("mundo"))
+```
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+Repo1[+] [unix] (11:38 21/07/2026)                                                                                                                                                                         3,4 All
+-- INSERT --
+
